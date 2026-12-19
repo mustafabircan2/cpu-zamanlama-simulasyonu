@@ -1,0 +1,34 @@
+CPU ZAMANLAMA SIMULASYONU
+Surecler: P1(gelis=0, islem=5), P2(gelis=1, islem=3), P3(gelis=2, islem=8), P4(gelis=3, islem=2)
+
+FCFS
+Calisma sirasi: P1[0-5] | P2[5-8] | P3[8-16] | P4[16-18]
+PID  Bekleme  Donus  Tamamlanma
+ P1        0      5           5
+ P2        4      7           8
+ P3        6     14          16
+ P4       13     15          18
+Ortalama bekleme: 5.75
+Ortalama donus: 10.25
+
+SJF (Kesmesiz)
+Calisma sirasi: P1[0-5] | P4[5-7] | P2[7-10] | P3[10-18]
+PID  Bekleme  Donus  Tamamlanma
+ P1        0      5           5
+ P2        6      9          10
+ P3        8     16          18
+ P4        2      4           7
+Ortalama bekleme: 4.0
+Ortalama donus: 8.5
+
+Round Robin (q=2)
+Calisma sirasi: P1[0-2] | P2[2-4] | P3[4-6] | P1[6-8] | P4[8-10] | P2[10-11] | P3[11-13] | P1[13-14] | P3[14-16] | P3[16-18]
+PID  Bekleme  Donus  Tamamlanma
+ P1        9     14          14
+ P2        7     10          11
+ P3        8     16          18
+ P4        5      7          10
+Ortalama bekleme: 7.25
+Ortalama donus: 11.75
+
+Gantt semasi gantt_chart.png dosyasina kaydedildi.
